@@ -5,6 +5,8 @@ Automation Script Template
 This is a starter template for creating new automation scripts.
 Contributors should copy this file to the scripts/ directory and customize it.
 
+# Manual edits only - This template is designed for human contributors to make non-AI edits.
+
 Features included:
 - Command-line argument parsing with argparse
 - Logging setup for info and error messages
